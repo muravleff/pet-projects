@@ -1,4 +1,4 @@
-package CreditCalculator;
+package loancalculator;
 
 import java.util.Scanner;
 

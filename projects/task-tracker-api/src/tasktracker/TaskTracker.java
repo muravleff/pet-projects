@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-public class tasktracker {
+public class TaskTracker {
 
     private static final List<Task> TASKS = new ArrayList<>();
     private static long nextId = 1;

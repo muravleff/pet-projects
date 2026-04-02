@@ -5,7 +5,7 @@ import java.util.Map;
 import java.util.Scanner;
 import java.util.UUID;
 
-public class urlshortener {
+public class UrlShortener {
 
     private static final Map<String, String> LINKS = new HashMap<>();
 
